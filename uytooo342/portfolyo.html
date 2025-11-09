@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolyo - Uyto</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <link rel="stylesheet" href="portfolyo-style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+20&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Allerta+Stencil&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Spline+Sans+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Anta&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    
+    <link
+        href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Poppins:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="icon" type="image/png" href="logo.png">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-text">Uyto</span>
+        </div>
+        <nav class="nav-links" id="nav-links-container">
+            <a href="index.html">Anasayfa</a>
+            <a href="hakkimizda.html">Hakkımızda</a>
+            <a href="hizmetler.html">Hizmetler</a>
+            <a href="portfolyo.html" class="active">Portfolyo</a> <a href="iletisim.html">İletişim</a>
+        </nav>
+        
+        <div class="hamburger-menu-icon" id="mobile-menu-toggle">
+            <i class="fas fa-bars"></i>
+            <span id="mobile-menu-close" style="display:none; margin-left:16px; cursor:pointer; font-size:1.8rem; color:#1a1aa6;">
+                <i class="fas fa-times"></i>
+            </span>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-bg-shapes">
+                <img src="images/sol.svg" alt="" class="shape-left">
+                <img src="images/sag.svg" alt="" class="shape-right">
+            </div>
+            <div class="container hero-content-wrapper">
+                <div class="text-content">
+                    <span class="blinking-cursor-box"></span>
+                    <h1></h1>
+                    <p>Tamamladığımız projeleri inceleyin ve bir sonraki projenin sizinki olmasını hayal edin.</p>
+                </div>
+                <div class="illustration-container">
+                   <img src="images/undraw_stock-prices_8nuz.svg" alt="Portfolyo İllüstrasyonu">
+                </div>
+            </div>
+        </section>
+        <section class="portfolio-gallery">
+            <div class="container">
+                <div class="portfolio-grid">
+
+                    <a href="https://yunusuygur1.github.io/bypoyrazelektrik_web-desing/" target="_blank" class="portfolio-item wide web-tasarimi ui-ux">
+                        <img src="images/poyraz.jpg" alt="Proje 1">
+                        <div class="overlay"></div>
+                        <i class="fas fa-arrow-up-right-from-square external-link-icon"></i>
+                        <div class="item-content">
+                            <span>Web Tasarımı / UI/UX</span>
+                            <h3>Elektrik-Elektronik Kurumsal Web Saysafı</h3>
+                        </div>
+                    </a>
+
+                    <a href="https://yunusuygur1.github.io/karacatekel/" target="_blank" class="portfolio-item yazilim">
+                        <img src="images/tekel.jpg" alt="Proje 2">
+                        <div class="overlay"></div>
+                        <i class="fas fa-arrow-up-right-from-square external-link-icon"></i>
+                        <div class="item-content">
+                            <span>Web Tasarımı / UI/UX</span>
+                            <h3>Karaca Tekel Sipariş Yönetimi</h3>
+                        </div>
+                    </a>
+
+                    <a href="https://yunusuygur1.github.io/portfolio-website/" target="_blank" class="portfolio-item ui-ux">
+                        <img src="images/portfolyo.png" alt="Proje 3">
+                        <div class="overlay"></div>
+                        <i class="fas fa-arrow-up-right-from-square external-link-icon"></i>
+                        <div class="item-content">
+                            <span>UI/UX</span>
+                            <h3>Portfolyo Tanıtım Web Sayfası</h3>
+                        </div>
+                    </a>
+
+                    <a href="https://www.atmacamedikal.com" target="_blank" class="portfolio-item wide web-tasarimi">
+                        <img src="images/atmaca.png" alt="Proje 4">
+                        <div class="overlay"></div>
+                        <i class="fas fa-arrow-up-right-from-square external-link-icon"></i>
+                        <div class="item-content">
+                            <span>Medikal Ürün Satışı</span>
+                            <h3>Atmaca Medikal Ürünleri</h3>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <section class="tag-scroller-container">
+        <div class="scroller-static-content">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            <div class="static-text">
+                <span>10+ Başarılı Proje</span>
+                <span>100% Müşteri Memnuniyeti</span>
+                <span>2+ Yıl Tecrübe</span>
+            </div>
+            <div class="divider-line"></div>
+        </div>
+        <div class="scroller-wrapper">
+            <div class="scroller-inner">
+                <span>Web Tasarımı</span>
+                <span>Yazılım Geliştirme</span>
+                <span>Yapay Zeka</span>
+                <span>Randevu Sistemleri</span>
+                <span>UI/UX Tasarım</span>
+                <span>Veritabanı Entegrasyonu</span>
+                <span>Kurumsal Websiteler</span>
+                <span>Web Tasarımı</span>
+                <span>Yazılım Geliştirme</span>
+                <span>Yapay Zeka</span>
+                <span>Randevu Sistemleri</span>
+                <span>UI/UX Tasarım</span>
+                <span>Veritabanı Entegrasyonu</span>
+                <span>Kurumsal Websiteler</span>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="uyto-footer-container">
+
+            <div class="footer-top-content">
+                <div class="footer-logo">
+                    <span style="font-family: 'Jersey 20', sans-serif; font-size: 40px; color: #1a1aa6;">Uyto</span>
+                </div>
+                <nav class="footer-menu">
+                    <a href="hakkimizda.html">Hakkımızda<i class="fas fa-angle-right"></i></a>
+                    <a href="hizmetler.html">Hizmetler <i class="fas fa-angle-right"></i></a>
+                    <a href="iletisim.html">İletişim<i class="fas fa-angle-right"></i></a>
+                </nav>
+            </div>
+
+            <hr class="footer-divider-sharp">
+
+            <div class="footer-bottom-content">
+
+                <div class="footer-contact-info">
+                    <p><a href="mailto:uytosoft@gmail.com">uytosoft@gmail.com</a></p>
+                    <p><a href="tel:+905388747236">+90 538 874 7236</a></p>
+                    <p><a href="tel:+905456117628">+90 545 611 7628</a></p>
+
+                </div>
+
+                <div class="footer-right-content">
+                    <div class="footer-social-icons">
+                        <a href="https://www.linkedin.com/in/yunus-emre-u-1070a3257" aria-label="LinkedIn"><i
+                                class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/yunusuygur1" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://www.instagram.com/yemreuygr/" aria-label="Instagram"><i
+                                class="fab fa-instagram"></i></a>
+                    </div>
+
+                    <div class="footer-copy">
+                        Telif Hakkı © 2025 Uyto'ya aittir. Tüm hakları saklıdır.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+    <script src="script.js"></script>
+    
+    <script src="portfolyo-script.js"></script>
+
+</body>
+
+</html>

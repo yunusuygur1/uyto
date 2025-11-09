@@ -1,0 +1,179 @@
+/* --- ÖZEL KAYDIRMA ÇUBUĞU STİLLERİ --- */
+
+/* Standart Yöntem (Firefox vb. için) */
+html {
+  scrollbar-width: thin; /* Çubuğu daha ince yapar ('auto' veya 'thin') */
+  scrollbar-color: #1a1aa6 #f7f8fc; /* thumb rengi / track rengi */
+}
+
+/* WebKit Yöntemi (Chrome, Safari, Edge vb. için) */
+
+/* Tüm kaydırma çubuğu */
+::-webkit-scrollbar {
+  width: 10px; /* Çubuğun genişliği */
+}
+
+/* Kaydırma çubuğunun zemini (Track) */
+::-webkit-scrollbar-track {
+  background: #f7f8fc; /* Açık gri arka plan */
+  border-radius: 5px;
+}
+
+/* Kaydırılan kısım (Thumb) */
+::-webkit-scrollbar-thumb {
+  background-color: #1a1aa6; /* Uyto mavisi */
+  border-radius: 5px;
+  border: 2px solid #f7f8fc; /* Thumb etrafında track renginde ince bir kenarlık (opsiyonel) */
+}
+
+/* Hover efekti (opsiyonel) */
+::-webkit-scrollbar-thumb:hover {
+  background-color: #0d0d52; /* Uyto mavisinin koyu tonu */
+}
+
+
+/* --- PROJE DETAY SAYFASI STİLLERİ --- */
+
+/* Hero Alanı */
+.project-detail-hero {
+    padding: 80px 0;
+    background-color: #f8f9fa; /* Portfolyo galerisi ile aynı arka plan */
+    text-align: center;
+}
+
+.project-detail-hero h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 3rem;
+    color: #0d253f;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.project-category {
+    display: inline-block;
+    font-family: 'Spline Sans Mono', monospace;
+    font-size: 1rem;
+    color: #1a1aa6;
+    background-color: #eef2f9;
+    padding: 5px 15px;
+    border-radius: 50px;
+    margin-bottom: 30px;
+}
+
+.live-site-btn {
+    display: inline-block;
+    background-color: #1BFD9C; /* Uyto Yeşil */
+    color: #0d253f;
+    padding: 12px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.1rem;
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.live-site-btn:hover {
+    background-color: #15d181;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(27, 253, 156, 0.3);
+}
+
+.live-site-btn .arrow {
+    margin-left: 8px;
+    transition: transform 0.3s ease;
+}
+.live-site-btn:hover .arrow {
+    transform: translateX(5px);
+}
+
+
+/* İçerik Alanı */
+.project-content {
+    padding: 80px 0;
+}
+
+.project-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* İki eşit sütun */
+    gap: 60px;
+    align-items: start; /* Sütunları yukarıdan hizala */
+}
+
+.project-description h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.8rem;
+    color: #0d253f;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #1a1aa6;
+    display: inline-block;
+}
+
+.project-description p {
+    font-family: 'Spline Sans Mono', monospace;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+/* Teknoloji Listesi */
+.tech-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.tech-list li {
+    display: flex;
+    align-items: center;
+    background-color: #f0f0f0;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-family: 'Spline Sans Mono', monospace;
+    font-size: 0.9rem;
+    color: #333;
+}
+
+.tech-list img {
+    height: 20px;
+    width: 20px;
+    margin-right: 8px;
+}
+
+/* GitHub Linki */
+.github-link {
+    display: inline-block;
+    color: #1a1aa6;
+    font-weight: 700;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.3s ease;
+}
+.github-link:hover {
+    border-bottom-color: #1a1aa6;
+}
+
+/* Proje Galerisi (Sağ Sütun) */
+.project-gallery img {
+    width: 100%;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* --- RESPONSIVE DÜZENLEME --- */
+@media (max-width: 992px) {
+    .project-layout {
+        grid-template-columns: 1fr; /* Tek sütuna düşür */
+        gap: 40px;
+    }
+    .project-detail-hero h1 {
+        font-size: 2.5rem;
+    }
+}

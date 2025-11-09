@@ -1,0 +1,980 @@
+/* --- ÖZEL KAYDIRMA ÇUBUĞU STİLLERİ --- */
+
+/* Standart Yöntem (Firefox vb. için) */
+html {
+    scrollbar-width: thin;
+    /* Çubuğu daha ince yapar ('auto' veya 'thin') */
+    scrollbar-color: #1a1aa6 #f7f8fc;
+    /* thumb rengi / track rengi */
+}
+
+/* WebKit Yöntemi (Chrome, Safari, Edge vb. için) */
+
+/* Tüm kaydırma çubuğu */
+::-webkit-scrollbar {
+    width: 10px;
+    /* Çubuğun genişliği */
+}
+
+/* Kaydırma çubuğunun zemini (Track) */
+::-webkit-scrollbar-track {
+    background: #f7f8fc;
+    /* Açık gri arka plan */
+    border-radius: 5px;
+}
+
+/* Kaydırılan kısım (Thumb) */
+::-webkit-scrollbar-thumb {
+    background-color: #1a1aa6;
+    /* Uyto mavisi */
+    border-radius: 5px;
+    border: 2px solid #f7f8fc;
+    /* Thumb etrafında track renginde ince bir kenarlık (opsiyonel) */
+}
+
+/* Hover efekti (opsiyonel) */
+::-webkit-scrollbar-thumb:hover {
+    background-color: #0d0d52;
+    /* Uyto mavisinin koyu tonu */
+}
+
+/* --- GENEL AYARLAR VE FONT'LAR --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff;
+}
+
+/* =====================================================
+TUTARLILIK İÇİN TÜM NAVBAR, HAMBURGER VE FOOTER STİLLERİ
+BU DOSYADAN SİLİNDİ. BU STİLLER ARTIK ANA "style.css" 
+DOSYASINDAN GELECEK.
+=====================================================
+*/
+
+
+/* --- HİZMETLER SAYFASI - HERO BÖLÜMÜ --- */
+.hero-section {
+    background-color: #ffffff;
+    padding: 80px 0;
+    overflow: hidden;
+    position: relative;
+    /* YENİ EKLENDİ - KAYDIRMA ÇUBUĞUNU BU DÜZELTECEK */
+}
+
+.hero-content-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+    gap: 50px;
+    position: relative;
+    /* YENİ EKLENDİ */
+    z-index: 1;
+    /* YENİ EKLENDİ */
+}
+
+.hero-section .text-content {
+    flex: 1;
+    max-width: 550px;
+}
+
+.blinking-cursor-box {
+    display: block;
+    width: 14px;
+    height: 14px;
+    background-color: #00FF00;
+    /* Canlı yeşil */
+    margin-bottom: 20px;
+    /* Başlıkla arasına boşluk koy */
+    animation: blink-box 1s step-end infinite;
+}
+
+/* 6. YENİ: Kutucuk animasyonu */
+@keyframes blink-box {
+
+    from,
+    to {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+}
+
+
+.hero-section h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 3.2rem;
+    font-weight: 700;
+    color: #111111;
+    line-height: 1.2;
+    margin-bottom: 25px;
+    text-transform: none;
+    min-height: 100px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    position: relative;
+    padding-top: 30px;
+}
+
+.hero-section h1::after {
+    content: '_';
+    animation: blink 1s infinite;
+    font-weight: 400;
+}
+
+.hero-section h1.typing-done::after {
+    content: '';
+    animation: none;
+}
+
+.hero-section p {
+    font-size: 1.15rem;
+    line-height: 1.7;
+    color: #555;
+    margin-bottom: 40px;
+    max-width: 500px;
+}
+
+.hero-section .cta-button {
+    display: inline-block;
+    background-color: #1a1aa6;
+    color: #ffffff;
+    padding: 15px 35px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.05rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 20px rgba(26, 26, 166, 0.2);
+}
+
+.hero-section .cta-button:hover {
+    background-color: #151590;
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(26, 26, 166, 0.3);
+}
+
+/* --- HERO BÖLÜMÜ SVG ANİMASYONLARI --- */
+
+.illustration-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    max-width: 600px;
+    height: 400px;
+    perspective: 1000px;
+    /* Bu satır önemli! */
+}
+
+/* Animasyonu değiştir */
+.illustration-container .animated-svg {
+    width: 100%;
+    height: 100%;
+    filter: drop-shadow(0 15px 30px rgba(0, 0, 0, 0.1));
+    /* Eski svgEntrance animasyonunu bununla değiştir */
+    animation: perspectiveIn 1.2s ease-out forwards 0.5s;
+}
+
+/* Animasyon adımlarını tanımla */
+@keyframes perspectiveIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8) rotateY(-45deg);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1) rotateY(0deg);
+    }
+}
+
+/* Cihazların yavaşça nefes alıp verme efekti */
+.laptop-group,
+.phone-group {
+    transform-origin: center center;
+    animation: deviceBreathing 10s ease-in-out infinite alternate;
+}
+
+/* Telefonun animasyon gecikmesi */
+.phone-group {
+    animation-delay: -5s;
+}
+
+/* Ekranların hafifçe parlaması */
+.screen-bg {
+    animation: screenGlow 4s ease-in-out infinite alternate 3s;
+}
+
+/* --- YENİ "VERİ AKIŞI" ANİMASYONU --- */
+
+/* Animasyonun başlangıç durumunu ve sonsuz döngüsünü ayarla */
+.laptop-content rect,
+.phone-content rect {
+    /* Animasyonu 3 saniye aralıklarla sonsuz döngüye sokuyoruz */
+    animation: lightUp 3s ease-in-out infinite;
+}
+
+/* Her bir bloğun farklı zamanlarda parlaması için gecikme ekliyoruz */
+.laptop-content rect:nth-child(1) {
+    animation-delay: 2.0s;
+}
+
+.laptop-content rect:nth-child(2) {
+    animation-delay: 2.2s;
+}
+
+.laptop-content rect:nth-child(3) {
+    animation-delay: 2.4s;
+}
+
+/* Telefon animasyonları, laptoptaki son animasyondan sonra başlasın */
+.phone-content rect:nth-child(1) {
+    animation-delay: 3.5s;
+}
+
+.phone-content rect:nth-child(2) {
+    animation-delay: 3.7s;
+}
+
+.phone-content rect:nth-child(3) {
+    animation-delay: 3.9s;
+}
+
+/* Animasyonun adımlarını (renk değişimini) tanımlıyoruz */
+@keyframes lightUp {
+
+    0%,
+    100% {
+        fill: #EAEAEA;
+        /* Başlangıç ve bitiş rengi (standart gri) */
+    }
+
+    50% {
+        fill: #1a1aa6;
+        /* Ortasında parlayacağı renk (Uyto mavisi) */
+    }
+}
+
+/* --- YENİ WİREFRAME'DEN TASARIMA ANİMASYONU --- */
+.laptop-content rect,
+.phone-content rect {
+    animation: wireframeToFill 2s ease-out forwards 2s;
+}
+
+/* --- HERO ARKA PLAN ŞEKİLLERİ --- */
+.hero-bg-shapes {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    /* İçeriğin arkasında kalmasını sağlar */
+    pointer-events: none;
+    /* Üzerine tıklanmasını engeller */
+}
+
+.hero-bg-shapes .shape-left {
+    position: absolute;
+    width: 450px;
+    /* Boyutu buradan istediğin gibi ayarla */
+    height: auto;
+    left: 0;
+    top: 50%;
+    /* Sol kenardan dışarı taşır ve dikey ortalar */
+    transform: translateY(-50%) translateX(-30%);
+    opacity: 0.9;
+}
+
+.hero-bg-shapes .shape-right {
+    position: absolute;
+    width: 450px;
+    /* Boyutu buradan istediğin gibi ayarla */
+    height: auto;
+    right: 0;
+    top: 50%;
+    /* Sağ kenardan dışarı taşır ve dikey ortalar */
+    transform: translateY(-50%) translateX(30%);
+    opacity: 0.9;
+}
+
+/* --- HİZMETLER BÖLÜMÜ GENEL STİLLERİ --- */
+.new-services-section {
+    padding: 100px 0;
+    background-color: #ffffff;
+    overflow-x: hidden;
+    /* Animasyon sırasında yatay kaydırmayı engelle */
+}
+
+/* --- GENEL BLOK YAPISI --- */
+.service-block {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    margin-bottom: 120px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 40px;
+}
+
+.service-block:last-child {
+    margin-bottom: 0;
+}
+
+/* --- ZİGZAG DÜZENİ KURALI --- */
+.service-block.left-aligned {
+    flex-direction: row-reverse;
+    /* Resmi sağa, metni sola alır */
+}
+
+/* --- ANİMASYON AYARLARI --- */
+.service-block-image,
+.service-block-content {
+    opacity: 0;
+    /* Başlangıçta görünmez yap */
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+/* Resim bloğu için animasyon başlangıç pozisyonu */
+.service-block-image {
+    flex: 1;
+    max-width: 35%;
+    transform: translateY(30px) scale(0.95);
+}
+
+/* Metin bloğu için animasyon başlangıç pozisyonu */
+.service-block-content {
+    flex: 1;
+    max-width: 45%;
+    transform: translateY(50px);
+}
+
+/* Farklı hizalamalar için animasyon gecikmeleri */
+.service-block.right-aligned .service-block-image {
+    transition-delay: 0.3s;
+}
+
+.service-block.right-aligned .service-block-content {
+    transition-delay: 0s;
+}
+
+.service-block.left-aligned .service-block-image {
+    transition-delay: 0s;
+}
+
+.service-block.left-aligned .service-block-content {
+    transition-delay: 0.3s;
+}
+
+/* JavaScript ile .visible class'ı eklendiğinde animasyonu başlat */
+.service-block.visible .service-block-image,
+.service-block.visible .service-block-content {
+    opacity: 1;
+    transform: translate(0, 0) scale(1);
+}
+
+/* --- RESİM STİLLERİ VE HOVER EFEKTİ --- */
+.service-block-image img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.4s ease-in-out;
+    filter: drop-shadow(0 15px 30px rgba(0, 0, 0, 0.08));
+}
+
+.service-block-image:hover img {
+    transform: scale(1.03) translateY(-5px);
+}
+
+/* --- İÇERİK (YAZI) STİLLERİ --- */
+.service-block-content h3 {
+    font-family: 'Spline Sans Mono', monospace;
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #1a1aa6;
+    margin-bottom: 20px;
+}
+
+.service-block-content p {
+    font-family: 'Spline Sans Mono', monospace;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+.service-block-content ul {
+    list-style: none;
+    margin-bottom: 30px;
+    padding-left: 0;
+}
+
+.service-block-content ul li {
+    font-family: 'Spline Sans Mono', monospace;
+    font-size: 1rem;
+    color: #444;
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 25px;
+}
+
+.service-block-content ul li::before {
+    content: '>';
+    color: #1BFD9C;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+.cta-link {
+    font-family: 'Spline Sans Mono', monospace;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+    color: #1a1aa6;
+    text-decoration: none;
+    font-size: 1.05rem;
+    transition: all 0.3s ease;
+}
+
+.cta-link:hover {
+    color: #0d253f;
+    transform: translateX(5px);
+}
+
+.cta-link .arrow {
+    transition: transform 0.3s ease;
+}
+
+.cta-link:hover .arrow {
+    transform: translateX(5px);
+}
+
+/* --- TEKNOLOJİLER BÖLÜMÜ (YENİ ANİMASYONLU HALİ) --- */
+.tech-stack-section {
+    padding: 120px 0;
+    background-color: #f8f9fa;
+    text-align: center;
+    position: relative;
+    /* Arka plan animasyonu için gerekli */
+    overflow: hidden;
+    /* Arka plan animasyonu için gerekli */
+}
+
+/* --- ANİMASYONLU ARKA PLAN --- */
+/* --- YENİ ANİMASYONLU PARÇACIK ARKA PLANI --- */
+.animated-bg-shapes {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.animated-bg-shapes .shape {
+    position: absolute;
+    display: block;
+    list-style: none;
+    background: rgba(26, 26, 166, 0.2);
+    /* Uyto'nun ana renginin soluk hali */
+    animation: particleAnimation 25s linear infinite;
+    bottom: -150px;
+    border-radius: 50%;
+    /* Şekilleri daire yap */
+}
+
+/* Farklı boyut ve hızlarda parçacıklar oluşturalım */
+.animated-bg-shapes .shape:nth-child(1) {
+    left: 15%;
+    width: 10px;
+    height: 10px;
+    animation-delay: 0s;
+    animation-duration: 12s;
+}
+
+.animated-bg-shapes .shape:nth-child(2) {
+    left: 5%;
+    width: 5px;
+    height: 5px;
+    animation-delay: 2s;
+    animation-duration: 17s;
+}
+
+.animated-bg-shapes .shape:nth-child(3) {
+    left: 75%;
+    width: 8px;
+    height: 8px;
+    animation-delay: 4s;
+}
+
+.animated-bg-shapes .shape:nth-child(4) {
+    left: 45%;
+    width: 12px;
+    height: 12px;
+    animation-delay: 0s;
+    animation-duration: 20s;
+}
+
+.animated-bg-shapes .shape:nth-child(5) {
+    left: 85%;
+    width: 6px;
+    height: 6px;
+    animation-delay: 1s;
+    animation-duration: 15s;
+}
+
+/* Eski @keyframes floatAndRotate'i BUNUNLA DEĞİŞTİR */
+@keyframes particleAnimation {
+    0% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-1000px);
+        /* Daha uzağa gitsinler */
+        opacity: 0;
+    }
+}
+
+/* İçeriğin, arka planın önünde durmasını sağla */
+.tech-content {
+    position: relative;
+    z-index: 2;
+}
+
+/* --- DAKTİLO EFEKTİ İÇİN STİLLER --- */
+.typewriter-heading {
+    display: inline-block;
+    /* İmlecin doğru yerde durması için */
+    position: relative;
+    min-height: 1.2em;
+    /* Yazı yazılırken zıplamayı önler */
+}
+
+.typewriter-heading::after {
+    content: '_';
+    position: absolute;
+    right: -10px;
+    animation: blink 1s infinite;
+    font-weight: 400;
+}
+
+.typewriter-heading.typing-done::after {
+    content: '';
+    animation: none;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
+
+/* --- DİĞER STİLLER --- */
+.tech-stack-section h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 2.5rem;
+    color: #0d253f;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.tech-stack-section p {
+    font-family: 'Spline Sans Mono', monospace;
+    font-size: 1.1rem;
+    color: #555;
+    max-width: 700px;
+    margin: 0 auto 60px auto;
+    line-height: 1.7;
+}
+
+.tech-logos-grid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.tech-logo {
+    height: 50px;
+    filter: grayscale(100%);
+    opacity: 0.7;
+    transition: all 0.3s ease-in-out;
+}
+
+.tech-logo:hover {
+    filter: grayscale(0%);
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+/* --- YENİ 3D BUTON STİLLERİ --- */
+/* --- Harekete Geçirici Mesaj (CTA) Yazı Stilleri ve Boşluk --- */
+.tech-cta {
+    margin-top: 80px;
+}
+
+.tech-cta h3 {
+    font-family: 'Spline Sans Mono', monospace;
+    font-size: 1.5rem;
+    color: #333;
+}
+
+.tech-cta .cta-heading-wrapper {
+    margin-bottom: 50px;
+    /* BUTONU AŞAĞI İTMEK İÇİN BU DEĞERİ ARTIRDIK */
+}
+
+.button {
+    -webkit-appearance: none;
+    appearance: none;
+    position: relative;
+    border-width: 0;
+    padding: 0 8px 12px;
+    min-width: 12em;
+    /* Genişliği biraz artırdım */
+    box-sizing: border-box;
+    background: transparent;
+    font-family: 'Oswald', sans-serif;
+    /* Fontu uyumlu hale getirdim */
+    font-weight: 700;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.button-top {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 0;
+    padding: 12px 20px;
+    /* İç boşluğu artırdım */
+    transform: translateY(0);
+    text-align: center;
+    color: #fff;
+    text-shadow: 0 -1px rgba(0, 0, 0, .25);
+    transition-property: transform;
+    transition-duration: .2s;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+.button:active .button-top {
+    transform: translateY(6px);
+}
+
+.button-top::after {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    border-radius: 8px;
+    /* Köşeleri biraz daha yuvarlak yaptım */
+    width: 100%;
+    height: 100%;
+    box-sizing: content-box;
+    /* RENK DEĞİŞİKLİĞİ BURADA YAPILDI */
+    background-image: radial-gradient(#2a2add, #1a1aa6);
+    /* Uyto Mavisi */
+    text-align: center;
+    color: #fff;
+    box-shadow: inset 0 0 0px 1px rgba(255, 255, 255, .2), 0 1px 2px 1px rgba(255, 255, 255, .2);
+    transition-property: border-radius, padding, width, transform;
+    transition-duration: .2s;
+}
+
+.button:active .button-top::after {
+    border-radius: 10px;
+    padding: 0 2px;
+}
+
+.button-bottom {
+    position: absolute;
+    z-index: -1;
+    bottom: 4px;
+    left: 4px;
+    border-radius: 12px / 16px 16px 12px 12px;
+    padding-top: 6px;
+    width: calc(100% - 8px);
+    height: calc(100% - 10px);
+    box-sizing: content-box;
+    /* RENK DEĞİŞİKLİĞİ BURADA YAPILDI */
+    background-color: #0d0d5e;
+    /* Koyu Mavi Gölge */
+    background-image: radial-gradient(4px 8px at 4px calc(100% - 8px), rgba(255, 255, 255, .25), transparent), radial-gradient(4px 8px at calc(100% - 4px) calc(100% - 8px), rgba(255, 255, 255, .25), transparent), radial-gradient(16px at -4px 0, white, transparent), radial-gradient(16px at calc(100% + 4px) 0, white, transparent);
+    box-shadow: 0px 2px 3px 0px rgba(0, 0, 0, 0.5), inset 0 -1px 3px 3px rgba(0, 0, 0, .4);
+    transition-property: border-radius, padding-top;
+    transition-duration: .2s;
+}
+
+.button:active .button-bottom {
+    border-radius: 10px 10px 8px 8px / 8px;
+    padding-top: 0;
+}
+
+.button-base {
+    position: absolute;
+    z-index: -2;
+    top: 4px;
+    left: 0;
+    border-radius: 12px;
+    width: 100%;
+    height: calc(100% - 4px);
+    background-color: rgba(0, 0, 0, .15);
+    box-shadow: 0 1px 1px 0 rgba(255, 255, 255, .75), inset 0 2px 2px rgba(0, 0, 0, .25);
+}
+
+/* =====================================================
+ANA "style.css" DOSYASINDA ZATEN BULUNDUĞU İÇİN
+TÜM "tag-scroller" STİLLERİ BU DOSYADAN SİLİNDİ.
+=====================================================
+*/
+
+/* Responsive Düzenlemeler */
+@media (max-width: 992px) {
+    .service-block {
+        flex-direction: column;
+        /* Tablet ve mobilde alt alta */
+        text-align: center;
+        gap: 30px;
+    }
+
+    .service-block-image,
+    .service-block-content {
+        max-width: 100%;
+        /* Tam genişlik */
+    }
+
+    .service-block-image img {
+        max-width: 80%;
+        /* Resimleri biraz küçült */
+    }
+
+    .service-block.left-aligned {
+        flex-direction: column;
+        /* mobilde sağa hizalı gibi davranmasını önler */
+    }
+
+    .service-block-content ul {
+        text-align: left;
+        /* Listeyi tekrar sola hizala */
+        padding-left: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .new-services-section h2 {
+        font-size: 2.2rem;
+        margin-bottom: 60px;
+    }
+
+    .service-block {
+        padding: 25px;
+        margin-bottom: 60px;
+    }
+
+    .service-block-content h3 {
+        font-size: 1.6rem;
+    }
+
+    .service-block-content p {
+        font-size: 1rem;
+    }
+
+    .service-block-image img {
+        max-width: 90%;
+    }
+}
+
+/* Responsive Tasarım */
+@media (max-width: 992px) {
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+        /* Tablette 2 sütun */
+    }
+}
+
+@media (max-width: 768px) {
+    .service-grid {
+        grid-template-columns: 1fr;
+        /* Mobilde tek sütun */
+    }
+}
+/* --- ÖZEL KAYDIRMA ÇUBUĞU STİLLERİ --- */
+/* ... (dosyanın üst kısmı değişmedi) ... */
+
+/* --- GENEL AYARLAR VE FONT'LAR --- */
+/* ... (değişmedi) ... */
+
+/* =====================================================
+TUTARLILIK İÇİN TÜM NAVBAR, HAMBURGER VE FOOTER STİLLERİ
+BU DOSYADAN SİLİNDİ.
+===================================================== */
+
+
+/* --- HİZMETLER SAYFASI - HERO BÖLÜMÜ --- */
+/* ... (Bu bölümün masaüstü stilleri değişmedi) ... */
+
+/* --- HİZMETLER BÖLÜMÜ GENEL STİLLERİ --- */
+/* ... (Bu bölümün masaüstü stilleri değişmedi) ... */
+
+/* --- TEKNOLOJİLER BÖLÜMÜ (YENİ ANİMASYONLU HALİ) --- */
+/* ... (Bu bölümün masaüstü stilleri değişmedi) ... */
+
+/* =====================================================
+ANA "style.css" DOSYASINDA ZATEN BULUNDUĞU İÇİN
+TÜM "tag-scroller" STİLLERİ BU DOSYADAN SİLİNDİ.
+===================================================== */
+
+/* --- Responsive Düzenlemeler --- */
+
+@media (max-width: 992px) {
+    /* YENİ: Hero Bölümü */
+    .hero-content-wrapper {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+    .hero-section .text-content {
+        max-width: 100%;
+        order: 2; /* Yazı alta gelsin */
+    }
+    .illustration-container {
+        max-width: 80%;
+        order: 1; /* Resim üste gelsin */
+        height: auto; /* Yüksekliği otomatik olsun */
+    }
+
+    /* YENİ: Teknoloji Bölümü */
+    .tech-stack-section h2 {
+        font-size: 2rem;
+    }
+    
+    /* MEVCUT: Hizmet Blokları */
+    .service-block {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+    .service-block-image,
+    .service-block-content {
+        max-width: 100%;
+    }
+    .service-block-image img {
+        max-width: 80%;
+    }
+    .service-block.left-aligned {
+        flex-direction: column;
+    }
+    .service-block-content ul {
+        text-align: left;
+        padding-left: 20px;
+    }
+}
+
+@media (max-width: 992px) {
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    /* YENİ: Hero Bölümü */
+    .hero-section {
+        /* ESKİSİ: padding: 60px 0; */
+        padding: 135px 0 60px 0; /* Navbar payı eklendi */
+    }
+
+    .hero-content-wrapper {
+        padding: 0 20px;
+    }
+
+    .hero-section h1 {
+        font-size: 2.5rem;
+        min-height: 80px; /* Min yükseklik küçültüldü */
+    }
+
+    .hero-section p {
+        font-size: 1.05rem;
+    }
+
+    /* YENİ: Teknoloji Bölümü */
+    .tech-stack-section {
+        padding: 100px 20px;
+    }
+
+    .tech-stack-section h2 {
+        font-size: 1.8rem;
+    }
+
+    .tech-stack-section p {
+        font-size: 1rem;
+        margin-bottom: 40px;
+    }
+
+    .tech-logos-grid {
+        gap: 30px;
+    }
+
+    .tech-logo {
+        height: 40px;
+    }
+
+    .tech-cta h3 {
+        font-size: 1.2rem;
+    }
+
+    .tech-cta .cta-heading-wrapper {
+        margin-bottom: 40px;
+    }
+
+    /* MEVCUT: Hizmet Blokları */
+    .new-services-section h2 {
+        font-size: 2.2rem;
+        margin-bottom: 60px;
+    }
+
+    .service-block {
+        padding: 0 20px; /* Kenar boşluğu düzeltildi */
+        margin-bottom: 60px;
+    }
+
+    .service-block-content h3 {
+        font-size: 1.6rem;
+    }
+
+    .service-block-content p {
+        font-size: 1rem;
+    }
+
+    .service-block-image img {
+        max-width: 90%;
+    }
+
+    /* Diğer 768px bloğundan gelen kural (birleştirildi) */
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+}
