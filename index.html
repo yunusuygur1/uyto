@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uyto - Geleceğinizi Şekillendiriyoruz</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Jersey+20&family=Allerta+Stencil&family=Orbitron:wght@700&family=Outfit:wght@400;700&display=swap"
+        rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+        <!-- Favicon -->
+        <link rel="icon" type="image/png" href="logo.png">
+</head>
+
+<body>
+    <header class="navbar">
+    <div class="logo">
+        <span class="logo-text">Uyto</span>
+    </div>
+    <nav class="nav-links" id="nav-links-container"> <a href="index.html" class="active">Anasayfa</a>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <a href="hizmetler.html">Hizmetler</a>
+        <a href="portfolyo.html">Portfolyo</a>
+        <a href="iletisim.html">İletişim</a>
+    </nav>
+    
+    <div class="hamburger-menu-icon" id="mobile-menu-toggle">
+        <i class="fas fa-bars"></i>
+        <span id="mobile-menu-close" style="display:none; margin-left:16px; cursor:pointer; font-size:1.8rem; color:#1a1aa6;">
+            <i class="fas fa-times"></i>
+        </span>
+    </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 data-text="Dijital Dünyada Sınırları Kaldırıyoruz"></h1>
+                    <p>Uyto olarak, markanız için sadece bir web sitesi değil, aynı zamanda dijital bir kimlik ve
+                        unutulmaz bir deneyim tasarlıyoruz.</p>
+                    <a href="hizmetler.html" class="hero-btn">Hizmetlerimizi İnceleyin</a>
+                </div>
+                <div class="hero-image">
+                    <svg viewBox="0 0 600 450" xmlns="imag">
+                        <style>
+                            /* Bu SVG'ye özel animasyon stili */
+                            .slide-in-right {
+                                opacity: 0;
+                                transform: translateX(50px);
+                                animation: slideInRight 1.2s cubic-bezier(0.25, 0.46, 0.45, 0.94) 0.5s forwards;
+                            }
+
+                            @keyframes slideInRight {
+                                to {
+                                    opacity: 1;
+                                    transform: translateX(0);
+                                }
+                            }
+                        </style>
+                        <g class="slide-in-right">
+                            <image href="images/undraw_programming_65t2.svg" x="0" y="0" height="450" width="600" />
+                        </g>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <section class="visual-divider-section">
+            <div class="visual-divider-container">
+
+                <div class="visual-divider-left">
+                    <div class="section-title" data-aos="fade-up"> 
+                        <h2 class="services-heading typewriter-heading-visual" data-text="Hizmetlerimizle Tanışın"></h2>
+                    </div>
+
+                    <p data-aos="fade-up" data-aos-delay="100">Web tasarımından özel yazılımlara kadar geniş bir yelpazede çözümler sunuyoruz.</p>
+
+                    <div class="service-cards-grid">
+                        <div class="service-card-3d" data-aos="fade-up" data-aos-delay="200">
+                            <div class="card-icon-3d"><i class="fas fa-palette"></i></div>
+                            <h3>Modern Web Tasarımı</h3>
+                            <p>Markanızın kimliğini yansıtan, kullanıcı odaklı ve estetik arayüzler tasarlıyoruz.</p>
+                        </div>
+                        <div class="service-card-3d" data-aos="fade-up" data-aos-delay="300">
+                            <div class="card-icon-3d"><i class="fas fa-code"></i></div>
+                            <h3>Özel Yazılım Çözümleri</h3>
+                            <p>İhtiyaçlarınıza özel, ölçeklenebilir ve performanslı web uygulamaları geliştiriyoruz.</p>
+                        </div>
+                        <div class="service-card-3d" data-aos="fade-up" data-aos-delay="400">
+                            <div class="card-icon-3d"><i class="fas fa-rocket"></i></div>
+                            <h3>Performans Optimizasyonu</h3>
+                            <p>Mevcut sitenizin hızını artırıyor, SEO uyumluluğunu sağlıyor ve dönüşüm oranlarını
+                                iyileştiriyoruz.</p>
+                        </div>
+                        <div class="service-card-3d" data-aos="fade-up" data-aos-delay="500">
+                            <div class="card-icon-3d"><i class="fas fa-headset"></i></div>
+                            <h3>Bakım ve Teknik Destek</h3>
+                            <p>Web sitenizin sürekli güncel, güvenli ve sorunsuz çalışması için düzenli destek
+                                sunuyoruz.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="visual-divider-right">
+                    <img src="images/blueshape1.svg" alt="Mavi Soyut Şekil" class="shape blue-shape">
+                </div>
+            </div>
+        </section>
+
+        <section class="growth-section">
+            <div class="growth-container">
+
+                <div class="growth-left" data-aos="fade-right">
+                    <div class="growth-bg-shapes">
+                        <img src="images/bgshape_white2.svg" alt="" class="shape-white">
+                        <img src="images/bg_2.svg" alt="" class="shape-blue">
+                    </div>
+
+                    <h2 class="growth-heading typewriter-heading-growth" data-text="Potansiyelinizi Dijitale Taşıyın">
+                    </h2>
+                    <h3>Büyümenizi Hızlandıracak Çözümler</h3>
+                    <p>
+                        Uyto olarak, işletmenizin her adımda daha ileri gitmesi için varız. Sadece bir web sitesi değil,
+                        sizi rakiplerinizden ayıracak, pazar payınızı artıracak ve müşterilerinize kesintisiz bir
+                        deneyim
+                        sunacak dijital stratejiler geliştiriyoruz. Başarıya giden yolda teknoloji ortağınız olalım.
+                    </p>
+
+                    <div class="growth-features-list">
+
+                        <div class="growth-feature-item">
+                            <div class="growth-feature-icon">
+                                <i class="fas fa-drafting-compass"></i>
+                            </div>
+                            <div class="growth-feature-text">
+                                <h3>Stratejik Yazılım Mimarisi</h3>
+                                <p>Uyto'nun gelişmiş SaaS platformlarıyla iş süreçlerinizi dönüştürün. Teknolojimiz,
+                                    operasyonel verimliliği artırır, kullanıcılara sorunsuz ve güvenilir bir deneyim
+                                    sunarken sürdürülebilir büyümeyi teşvik eder.</p>
+                            </div>
+                        </div>
+
+                        <div class="growth-feature-item">
+                            <div class="growth-feature-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="growth-feature-text">
+                                <h3>Veri Odaklı Performans</h3>
+                                <p>Verilerinizin tüm potansiyelini Uyto'nun optimizasyon çözümleriyle ortaya çıkarın.
+                                    Teknolojimiz, karmaşık veri kümelerini eyleme geçirilebilir içgörülere
+                                    dönüştürerek, başarıya giden yolda hassasiyet ve kolaylıkla ilerlemenize yardımcı
+                                    olur.</p>
+                            </div>
+                        </div>
+
+                        <div class="growth-feature-item">
+                            <div class="growth-feature-icon">
+                                <i class="fas fa-desktop"></i>
+                            </div>
+                            <div class="growth-feature-text">
+                                <h3>Uyto ile Dijital Varlığınızı Yükseltin</h3>
+                                <p>Performans ve ölçeklenebilirlik için tasarlanmış özel web uygulamalarıyla çevrimiçi
+                                    işinizi güçlendirin. Kullanıcı dostu arayüzlerden güvenli e-ticaret platformlarına
+                                    kadar, Uyto dijital ayak izinizi güçlendiren çözümler sunar.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="growth-right" data-aos="fade-left">
+                    <img src="images/undraw_stepping-up_4q3b.svg" alt="Büyümeyi Temsil Eden İllüstrasyon">
+                </div>
+
+            </div>
+        </section>
+
+        <section class="swiper-portfolio-section">
+            <div class="swiper-portfolio-bg-shapes">
+                <img src="images/shapes_bg3.svg" alt="Arka Plan Şekli" class="abstract-shape">
+            </div>
+            <div class="swiper-portfolio-container" data-aos="zoom-in">
+
+                <h2>HAYALLERİNİZİ BİZİMLE PAYLAŞIN</h2>
+
+                <div class="swiper mySwiper">
+                    <div class="swiper-wrapper">
+
+                        <div class="swiper-slide">
+                            <img src="images/atmaca.png" alt="Portfolyo Proje 1">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="images/portfolyo.png" alt="Portfolyo Proje 2">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="images/tekel.jpg" alt="Portfolyo Proje 3">
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="call-to-action-section">
+            <div class="cta-bg-shapes"> <img src="images/bgshape_white2.svg" alt="Arka Plan Şekli Beyaz"
+                    class="cta-shape-white">
+                <img src="images/shapes_bg3.svg" alt="Arka Plan Şekli Mavi" class="cta-shape-blue">
+            </div>
+            <div class="container cta-layout">
+                <div class="cta-content" data-aos="fade-right">
+                    <div class="title-accent"></div>
+                    <h2 class="typewriter-heading-cta" data-text="Aklınızda bir proje mi var?"></h2>
+                    <p>Projenizi, işinizi veya girişiminizi bir sonraki seviyeye nasıl taşıyabileceğimizi görüşmek için
+                        bize ulaşmaktan çekinmeyin.</p>
+                    <p class="cta-email">
+                        <a href="mailto:uytosoft@gmail.com" class="mail-hover-new">uytosoft@gmail.com</a>
+                    </p>
+                </div>
+                <div class="cta-image-wrapper" data-aos="fade-left">
+                    <img src="images/undraw_personal-email_hfut.svg" alt="Bize Ulaşın İllüstrasyonu">
+                </div>
+            </div>
+        </section>
+
+        <section class="tag-scroller-container">
+            <div class="scroller-static-content">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                <div class="static-text">
+                    <span>10+ Başarılı Proje</span>
+                    <span>100% Müşteri Memnuniyeti</span>
+                    <span>2+ Yıl Tecrübe</span>
+                </div>
+                <div class="divider-line"></div>
+            </div>
+            <div class="scroller-wrapper">
+                <div class="scroller-inner">
+                    <span>Web Tasarımı</span>
+                    <span>Yazılım Geliştirme</span>
+                    <span>Yapay Zeka</span>
+                    <span>Randevu Sistemleri</span>
+                    <span>UI/UX Tasarım</span>
+                    <span>Veritabanı Entegrasyonu</span>
+                    <span>Kurumsal Websiteler</span>
+                    <span>Web Tasarımı</span>
+                    <span>Yazılım Geliştirme</span>
+                    <span>Yapay Zeka</span>
+                    <span>Randevu Sistemleri</span>
+                    <span>UI/UX Tasarım</span>
+                    <span>Veritabanı Entegrasyonu</span>
+                    <span>Kurumsal Websiteler</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="uyto-footer-container">
+
+            <div class="footer-top-content">
+                <div class="footer-logo">
+                    <span style="font-family: 'Jersey 20', sans-serif; font-size: 40px; color: #1a1aa6;">Uyto</span>
+                </div>
+                <nav class="footer-menu">
+                    <a href="hakkimizda.html">Hakkımızda<i class="fas fa-angle-right"></i></a>
+                    <a href="hizmetler.html">Hizmetler <i class="fas fa-angle-right"></i></a>
+                    <a href="iletisim.html">İletişim<i class="fas fa-angle-right"></i></a>
+                </nav>
+            </div>
+
+            <hr class="footer-divider-sharp">
+
+            <div class="footer-bottom-content">
+
+                <div class="footer-contact-info">
+                    <p><a href="mailto:uytosoft@gmail.com">uytosoft@gmail.com</a></p>
+                    <p><a href="tel:+905388747236">+90 538 874 7236</a></p>
+                    <p><a href="tel:+905456117628">+90 545 611 7628</a></p>
+
+                </div>
+
+                <div class="footer-right-content">
+                    <div class="footer-social-icons">
+                        <a href="https://www.linkedin.com/in/yunus-emre-u-1070a3257" aria-label="LinkedIn"><i
+                                class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/yunusuygur1" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://www.instagram.com/yemreuygr/" aria-label="Instagram"><i
+                                class="fab fa-instagram"></i></a>
+                    </div>
+
+                    <div class="footer-copy">
+                        Telif Hakkı © 2025 Uyto'ya aittir. Tüm hakları saklıdır.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim - Uyto</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    
+    <link rel="stylesheet" href="iletisim-style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <link
+        href="https://fonts.googleapis.com/css2?family=Allerta+Stencil&family=Copse&family=Jersey+20&family=Orbitron:wght@700&family=Oswald:wght@500&family=Spline+Sans+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Allerta+Stencil&family=Anta&family=Jersey+20&family=Oswald:wght@700&family=Orbitron:wght@700&family=Poppins:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="icon" type="image/png" href="logo.png">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-text">Uyto</span>
+        </div>
+        <nav class="nav-links" id="nav-links-container">
+            <a href="index.html">Anasayfa</a>
+            <a href="hakkimizda.html">Hakkımızda</a>
+            <a href="hizmetler.html">Hizmetler</a>
+            <a href="portfolyo.html">Portfolyo</a>
+            <a href="iletisim.html" class="active">İletişim</a>
+        </nav>
+        
+        <div class="hamburger-menu-icon" id="mobile-menu-toggle">
+            <i class="fas fa-bars"></i>
+            <span id="mobile-menu-close" style="display:none; margin-left:16px; cursor:pointer; font-size:1.8rem; color:#1a1aa6;">
+                <i class="fas fa-times"></i>
+            </span>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero-section">
+            <div class="hero-bg-shapes">
+                <img src="images/sol.svg" alt="" class="shape-left">
+                <img src="images/sag.svg" alt="" class="shape-right">
+            </div>
+            <div class="container hero-content-wrapper">
+                <div class="text-content">
+                    <span class="blinking-cursor-box"></span>
+
+                    <h1></h1>
+                    <p>Projeniz hakkında konuşmak, sorularınızı yanıtlamak veya sadece bir kahve içmek için buradayız</p>
+                </div>
+                <div class="illustration-container">
+                     <img src="images/undraw_contact-us_kcoa.svg" alt="İletişim İllüstrasyonu">
+
+                </div>
+            </div>
+        </section>
+        <section class="contact-details-section">
+            <div class="container contact-layout">
+                
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12046.20815306877!2d29.10519968841572!3d40.9935041018286!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cac1a877963d3b%3A0x6b4931a5f874284d!2zxLBuxJZuw7wgTWFoLiwgQXRhxZ9laGlyL8Swc3RhbmJ1bA!5e0!3m2!1str!2str!4v1730999880123!5m2!1str!2str"
+                        width="100%"
+                        height="100%"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+                
+                <div class="contact-info">
+                    <h3>Ofis Lokasyonu:</h3>
+                    <div class="location">
+                        <h4>Merkez (TR)</h4>
+                        <p>Ataşehir, İnönü Mahallesi, İstanbul<br>Türkiye</p>
+                    </div>
+
+                    <h3>Telefon Numarası:</h3>
+                    <p><a href="tel:+905388747236" class="phone-hover">+90 538 874 7236</a></p>
+                    <p><a href="tel:+905456117628" class="phone-hover">+90 545 611 7628</a></p>
+
+                    <h3>Bize Yazın:</h3>
+                    <p><a href="mailto:uytosoft@gmail.com" class="mail-hover-new">uytosoft@gmail.com</a></p>
+
+                    <h3>Bize Mesaj Gönderin:</h3>
+                    <div class="social-links-simple">
+                         <a href="#" target="_blank" title="Facebook" class="icon-simple facebook">
+                            <svg viewBox="0 0 320 512" height="1.6em">
+                                <path
+                                    d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z" />
+                            </svg>
+                        </a>
+                        <a href="#" target="_blank" title="Instagram" class="icon-simple instagram">
+                            <svg viewBox="0 0 448 512" height="1.6em">
+                                <path
+                                    d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z" />
+                            </svg>
+                        </a>
+                        <a href="#" target="_blank" title="Twitter" class="icon-simple twitter">
+                            <svg viewBox="0 0 512 512" height="1.6em">
+                                <path
+                                    d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z" />
+                            </svg>
+                        </a>
+                        <a href="#" target="_blank" title="LinkedIn" class="icon-simple linkedin">
+                            <svg viewBox="0 0 448 512" height="1.6em">
+                                <path
+                                    d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="faq-section">
+            <div class="container">
+                <div class="faq-box">
+                    <div class="faq-list">
+
+                        <div class="faq-item">
+    <button class="faq-question">
+        <h2>Bir web sitesi projesi ne kadar sürer ve süreç nasıl işler?</h2>
+        <i class="fa-solid fa-chevron-right"></i>
+    </button>
+    <div class="faq-answer">
+        <div class="answer-point">
+            <div class="answer-number faq-counter" data-target="1">00</div>
+            <div class="answer-text">
+                <h4>Keşif & Strateji (1 Hafta)</h4>
+                <p>Proje hedeflerinizi ve ihtiyaçlarınızı analiz ettiğimiz temel planlama aşamasıdır.</p>
+            </div>
+        </div>
+        <div class="answer-point">
+            <div class="answer-number faq-counter" data-target="2">00</div>
+            <div class="answer-text">
+                <h4>Tasarım & Geliştirme (3-6 Hafta)</h4>
+                <p>Onaylanan stratejiye uygun, modern arayüzler tasarlanır ve sitenizin kodlaması yapılır.</p>
+            </div>
+        </div>
+        <div class="answer-point">
+            <div class="answer-number faq-counter" data-target="3">00</div>
+            <div class="answer-text">
+                <h4>Test & Yayın (1 Hafta)</h4>
+                <p>Siteyi tüm cihazlarda test eder, son onayınızı alır ve projeyi yayına alırız.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                <h2>Proje bittikten sonra teknik destek veya bakım hizmeti sunuyor musunuz?</h2>
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </button>
+                            <div class="faq-answer">
+                                <div class="answer-point">
+                                    <div class="answer-number faq-counter" data-target="1">00</div>
+                                    <div class="answer-text">
+                                        <h4>Kapsamlı Destek Paketleri</h4>
+                                        <p>Kesinlikle evet. Sitenizin her zaman güncel, hızlı ve güvende kalması bizim
+                                            için
+                                            önemlidir. Proje tesliminden sonra, ihtiyaçlarınıza özel olarak
+                                            hazırladığımız aylık
+                                            veya yıllık bakım ve destek paketlerimizden birini seçebilirsiniz.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                <h2>Web sitesi fiyatlandırması nasıl yapılıyor?</h2>
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </button>
+                            <div class="faq-answer">
+                                <div class="answer-point">
+                                    <div class="answer-number faq-counter" data-target="1">00</div>
+                                    <div class="answer-text">
+                                        <h4>Projeye Özel Teklif</h4>
+                                        <p>Her proje benzersizdir, bu yüzden sabit bir fiyat listemiz yok.
+                                            Fiyatlandırma;
+                                            projenin kapsamına, istenen özelliklere (örneğin e-ticaret, blog, özel
+                                            animasyonlar), sayfa sayısına ve tasarımın karmaşıklığına göre belirlenir.
+                                            Sizinle
+                                            yapacağımız ilk görüşmeden sonra, tüm ihtiyaçlarınızı içeren detaylı ve
+                                            şeffaf bir
+                                            teklif sunarız.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="call-to-action-section">
+            <div class="container cta-layout">
+                <div class="cta-content">
+                    <div class="title-accent"></div>
+                    <h2 class="typewriter-heading-cta" data-text="Aklınızda bir proje mi var?"></h2>
+                    <p>Projenizi, işinizi veya girişiminizi bir sonraki seviyeye nasıl taşıyabileceğimizi görüşmek için
+                        bize ulaşmaktan çekinmeyin.</p>
+                    <p class="cta-email">
+                        <a href="mailto:uytosoft@gmail.com" class="mail-hover-new">uytosoft@gmail.com</a>
+                    </p>
+                </div>
+                <div class="cta-image-wrapper">
+                    <img src="images/undraw_personal-email_hfut.svg" alt="Bize Ulaşın İllüstrasyonu">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section class="tag-scroller-container">
+        <div class="scroller-static-content">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            <div class="static-text">
+                <span>10+ Başarılı Proje</span>
+                <span>100% Müşteri Memnuniyeti</span>
+                <span>2+ Yıl Tecrübe</span>
+            </div>
+            <div class="divider-line"></div>
+        </div>
+        <div class="scroller-wrapper">
+            <div class="scroller-inner">
+                <span>Web Tasarımı</span>
+                <span>Yazılım Geliştirme</span>
+                <span>Yapay Zeka</span>
+                <span>Randevu Sistemleri</span>
+                <span>UI/UX Tasarım</span>
+                <span>Veritabanı Entegrasyonu</span>
+                <span>Kurumsal Websiteler</span>
+                <span>Web Tasarımı</span>
+                <span>Yazılım Geliştirme</span>
+                <span>Yapay Zeka</span>
+                <span>Randevu Sistemleri</span>
+                <span>UI/UX Tasarım</span>
+                <span>Veritabanı Entegrasyonu</span>
+                <span>Kurumsal Websiteler</span>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="uyto-footer-container">
+            <div class="footer-top-content">
+                <div class="footer-logo">
+                    <span style="font-family: 'Jersey 20', sans-serif; font-size: 40px; color: #1a1aa6;">Uyto</span>
+                </div>
+                <nav class="footer-menu">
+                    <a href="hakkimizda.html">Hakkımızda<i class="fas fa-angle-right"></i></a>
+                    <a href="hizmetler.html">Hizmetler <i class="fas fa-angle-right"></i></a>
+                    <a href="iletisim.html">İletişim<i class="fas fa-angle-right"></i></a>
+                </nav>
+            </div>
+            <hr class="footer-divider-sharp">
+            <div class="footer-bottom-content">
+                <div class="footer-contact-info">
+                    <p><a href="mailto:uytosoft@gmail.com">uytosoft@gmail.com</a></p>
+                    <p><a href="tel:+905388747236">+90 538 874 7236</a></p>
+                    <p><a href="tel:+905456117628">+90 545 611 7628</a></p>
+                </div>
+                <div class="footer-right-content">
+                    <div class="footer-social-icons">
+                        <a href="https://www.linkedin.com/in/yunus-emre-u-1070a3257" aria-label="LinkedIn"><i
+                                class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/yunusuygur1" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://www.instagram.com/yemreuygr/" aria-label="Instagram"><i
+                                class="fab fa-instagram"></i></a>
+                    </div>
+                    <div class="footer-copy">
+                        Telif Hakkı © 2025 Uyto'ya aittir. Tüm hakları saklıdır.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    
+    <script src="script.js"></script>
+
+    <script src="iletisim-script.js"></script>
+
+</body>
+
+</html>
