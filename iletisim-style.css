@@ -462,39 +462,74 @@ body {
 @media (max-width: 768px) {
     /* HİZMETLER'DEN GELEN YENİ HERO RESPONSIVE AYARLARI */
     .hero-section {
-        padding: 60px 0;
+        /* ESKİSİ BUYDU: */
+        /* padding: 60px 0; */
+
+        /* YENİSİ BU (Navbar payı + 60px boşluk): */
+        padding: 135px 0 60px 0;
     }
+
     .hero-content-wrapper {
         padding: 0 20px;
     }
+
     .hero-section h1 {
         font-size: 2.5rem;
         min-height: 80px; /* Min yükseklik küçültüldü */
     }
+
     .hero-section p {
         font-size: 1.05rem;
     }
 
     /* İLETİŞİM'İN ESKİ RESPONSIVE AYARLARI */
-    .container { padding: 0 20px; }
-    .contact-details-section { padding: 60px 0 80px 0; }
+    .container {
+        padding: 0 20px;
+    }
+
+    .contact-details-section {
+        padding: 60px 0 80px 0;
+    }
+
     .map-container {
         height: 350px;
         border-width: 2px;
     }
-    .contact-info h3 { font-size: 1.6rem; }
-    .contact-info h4 { font-size: 1.15rem; }
-    .contact-info p { font-size: 1rem; }
-    .faq-question h2 { font-size: 1.3rem; }
-    .faq-box { padding: 10px 20px; }
-    .answer-text h4 { font-size: 1.2rem; }
-    .answer-text p { font-size: 1rem; }
+
+    .contact-info h3 {
+        font-size: 1.6rem;
+    }
+
+    .contact-info h4 {
+        font-size: 1.15rem;
+    }
+
+    .contact-info p {
+        font-size: 1rem;
+    }
+
+    .faq-question h2 {
+        font-size: 1.3rem;
+    }
+
+    .faq-box {
+        padding: 10px 20px;
+    }
+
+    .answer-text h4 {
+        font-size: 1.2rem;
+    }
+
+    .answer-text p {
+        font-size: 1rem;
+    }
 
     .answer-point {
         gap: 15px; /* Boşluğu 25px'ten 15px'e düşür */
     }
+
     .answer-number {
-        width: 40px;  /* Numarayı 45px'ten 40px'e küçült */
+        width: 40px; /* Numarayı 45px'ten 40px'e küçült */
         height: 40px;
         font-size: 1rem; /* Yazı tipini de biraz küçült */
     }

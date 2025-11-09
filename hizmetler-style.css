@@ -894,18 +894,28 @@ TÜM "tag-scroller" STİLLERİ BU DOSYADAN SİLİNDİ.
     }
 }
 
+@media (max-width: 992px) {
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
 @media (max-width: 768px) {
     /* YENİ: Hero Bölümü */
     .hero-section {
-        padding: 60px 0;
+        /* ESKİSİ: padding: 60px 0; */
+        padding: 135px 0 60px 0; /* Navbar payı eklendi */
     }
+
     .hero-content-wrapper {
         padding: 0 20px;
     }
+
     .hero-section h1 {
         font-size: 2.5rem;
         min-height: 80px; /* Min yükseklik küçültüldü */
     }
+
     .hero-section p {
         font-size: 1.05rem;
     }
@@ -914,22 +924,28 @@ TÜM "tag-scroller" STİLLERİ BU DOSYADAN SİLİNDİ.
     .tech-stack-section {
         padding: 100px 20px;
     }
+
     .tech-stack-section h2 {
         font-size: 1.8rem;
     }
+
     .tech-stack-section p {
         font-size: 1rem;
         margin-bottom: 40px;
     }
+
     .tech-logos-grid {
         gap: 30px;
     }
+
     .tech-logo {
         height: 40px;
     }
+
     .tech-cta h3 {
         font-size: 1.2rem;
     }
+
     .tech-cta .cta-heading-wrapper {
         margin-bottom: 40px;
     }
@@ -939,28 +955,25 @@ TÜM "tag-scroller" STİLLERİ BU DOSYADAN SİLİNDİ.
         font-size: 2.2rem;
         margin-bottom: 60px;
     }
+
     .service-block {
         padding: 0 20px; /* Kenar boşluğu düzeltildi */
         margin-bottom: 60px;
     }
+
     .service-block-content h3 {
         font-size: 1.6rem;
     }
+
     .service-block-content p {
         font-size: 1rem;
     }
+
     .service-block-image img {
         max-width: 90%;
     }
-}
 
-@media (max-width: 992px) {
-    .service-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (max-width: 768px) {
+    /* Diğer 768px bloğundan gelen kural (birleştirildi) */
     .service-grid {
         grid-template-columns: 1fr;
     }
